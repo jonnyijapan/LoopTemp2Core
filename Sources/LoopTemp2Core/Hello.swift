@@ -7,8 +7,8 @@
 
 import SwiftUI
 
-struct Hello: View {
-	var body: some View {
+public struct Hello: View {
+	public var body: some View {
 		Text("Hello, world!")
 	}
 }
